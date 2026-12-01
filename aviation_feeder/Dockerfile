@@ -19,7 +19,7 @@
 # FROM so it is usable as a global build arg in the final-stage FROM. Builds
 # (local and CI) use this pinned default -- we intentionally do NOT ship a
 # build.yaml / let the HA builder override BUILD_FROM, so the digest stays fixed.
-ARG BUILD_FROM=ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-996@sha256:6d77e136db65a7b0e9dc4d1ae80ffe5afdc5dee66ef54966af98224e3dc8257d
+ARG BUILD_FROM=ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1001@sha256:180a86e59300dc69071cb19a9ab3a07a9979966e68121021a3fe50310a755cee
 
 # --- Feeder source stages -------------------------------------------------
 # Images pinned to tag@digest so Renovate's dockerfile manager (grouped as
@@ -32,8 +32,8 @@ FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-558@sha256:20f48bac
 FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-861@sha256:0314cd4d73d394ae9d54335b77a753fc088cb33dc01c3de529bdfb64c2288523 AS opensky
 FROM ghcr.io/sdr-enthusiasts/docker-adsbhub:latest-build-546@sha256:2a12260c9288755bbdcdd7398466dc95b7cd22400fdaa580fd534aaa7b0c08fb AS adsbhub
 FROM ghcr.io/plane-watch/docker-plane-watch:v0.0.11@sha256:0033f1c9aa10f291a40eae0fc03f4f6cf18f86595eebacdd68956944b36c93ca AS planewatch
-FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-117@sha256:26a8da145fb8747ea1939d398dee2a70428fc5c98aed050800fff3326ec2aeae AS sdrmap
-FROM ghcr.io/sdr-enthusiasts/docker-radarbox:latest-build-902@sha256:864598670a781b74e24c9be473e27ca4829df4d3302addc3dcb3a0153b34660d AS radarbox
+FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-121@sha256:6a2a06d84d217bf316f5f08c865058ff275a5b15b24371cdc57cb3fccc90e31f AS sdrmap
+FROM ghcr.io/sdr-enthusiasts/docker-radarbox:latest-build-906@sha256:d7e5ea554e777f7486cd50c77678340cc98a99e218994ec38a4731f7794837a2 AS radarbox
 # AirNav ships rbfeeder only for ARM. On arm64 the base image has a NATIVE
 # rbfeeder (and no qemu); on amd64 it has the armhf binary + qemu-arm-static.
 # Stage exactly the runtime this arch needs into /rbx so the final image can copy
