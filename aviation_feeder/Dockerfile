@@ -31,7 +31,7 @@ FROM ghcr.io/sdr-enthusiasts/docker-flightradar24:latest-build-875@sha256:3a3a69
 FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-558@sha256:20f48bac1de5d3599fe67d9a035173ad23c8eb88d051f6e9f2551fbcae0699c2 AS planefinder
 FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-861@sha256:0314cd4d73d394ae9d54335b77a753fc088cb33dc01c3de529bdfb64c2288523 AS opensky
 FROM ghcr.io/sdr-enthusiasts/docker-adsbhub:latest-build-546@sha256:2a12260c9288755bbdcdd7398466dc95b7cd22400fdaa580fd534aaa7b0c08fb AS adsbhub
-FROM ghcr.io/plane-watch/docker-plane-watch:v0.0.11@sha256:0033f1c9aa10f291a40eae0fc03f4f6cf18f86595eebacdd68956944b36c93ca AS planewatch
+FROM ghcr.io/plane-watch/docker-plane-watch:v0.0.11@sha256:514dfc6ccf216b5b042b3573a818edec1191fbf148bbc3c722489d27b2ef0da6 AS planewatch
 FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-121@sha256:6a2a06d84d217bf316f5f08c865058ff275a5b15b24371cdc57cb3fccc90e31f AS sdrmap
 FROM ghcr.io/sdr-enthusiasts/docker-radarbox:latest-build-906@sha256:d7e5ea554e777f7486cd50c77678340cc98a99e218994ec38a4731f7794837a2 AS radarbox
 # AirNav ships rbfeeder only for ARM. On arm64 the base image has a NATIVE
