@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.21](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.20...aviation_feeder-v0.0.21) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/plane-watch/docker-plane-watch:v0.0.11 docker digest to 514dfc6 ([#332](https://github.com/bakerkj/hass-aviation-feeder/issues/332)) ([e1e37b7](https://github.com/bakerkj/hass-aviation-feeder/commit/e1e37b7e392b785b921032a11920f61d27f56a2f))
+
 ## [0.0.20](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.19...aviation_feeder-v0.0.20) (2026-12-04)
 
 
