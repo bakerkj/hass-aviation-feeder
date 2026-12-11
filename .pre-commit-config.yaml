@@ -24,7 +24,7 @@ repos:
   # tracked .py: the aviation_feeder_mqtt package, the build-time helpers
   # (assert-units.py, patch-mlat-client.py), CI scripts, and the unit tests.
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       - id: ruff-check
         args: ["--fix"]
@@ -104,7 +104,7 @@ repos:
         args: ["-w", "-i", "2", "-ci"]
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint
         args:
