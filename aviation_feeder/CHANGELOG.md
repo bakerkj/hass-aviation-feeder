@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.0.21](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.20...aviation_feeder-v0.0.21) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** update adsb-ultrafeeder image to latest-build-1002 ([#335](https://github.com/bakerkj/hass-aviation-feeder/issues/335)) ([e1ec170](https://github.com/bakerkj/hass-aviation-feeder/commit/e1ec170d52f8abae54b803866404838f288a463a))
+* **deps:** update ghcr.io/astral-sh/uv docker tag to v0.13.13 ([#338](https://github.com/bakerkj/hass-aviation-feeder/issues/338)) ([ecc322e](https://github.com/bakerkj/hass-aviation-feeder/commit/ecc322e1ce30ad8d98e4a199fd5c47deb77ec958))
+* **deps:** update ghcr.io/plane-watch/docker-plane-watch:v0.0.11 docker digest to 514dfc6 ([#332](https://github.com/bakerkj/hass-aviation-feeder/issues/332)) ([e1e37b7](https://github.com/bakerkj/hass-aviation-feeder/commit/e1e37b7e392b785b921032a11920f61d27f56a2f))
+* **deps:** update uv to v0.13.14 ([#342](https://github.com/bakerkj/hass-aviation-feeder/issues/342)) ([9970312](https://github.com/bakerkj/hass-aviation-feeder/commit/99703127e2c1e1d07c6e6c723995678933dcee62))
+
 ## [0.0.20](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.19...aviation_feeder-v0.0.20) (2026-12-04)
 
 
