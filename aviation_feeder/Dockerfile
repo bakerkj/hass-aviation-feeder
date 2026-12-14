@@ -26,7 +26,7 @@ ARG BUILD_FROM=ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1002
 # "sdr-enthusiasts base images") tracks and bumps them.
 FROM ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 FROM ghcr.io/sdr-enthusiasts/docker-dump978:latest-build-817@sha256:2ba6c7cd47c528832942765079f82b6f4c3b3b24356dacaeb8e31fc9ec892299 AS dump978
-FROM ghcr.io/sdr-enthusiasts/docker-piaware:latest-build-681@sha256:8c4ed8341213f5b55a6b447788292af1ef4a908c863dba43fa7dcaf35c148096 AS piaware
+FROM ghcr.io/sdr-enthusiasts/docker-piaware:latest-build-683@sha256:2b5f9228a2b9a6a947319950023bb3cacc2e25144a28491ae1609e9dc8711bad AS piaware
 FROM ghcr.io/sdr-enthusiasts/docker-flightradar24:latest-build-875@sha256:3a3a69d9c638cbf92b1c6bb48c3a520eb1107bdd1a454ae07196695a3d63885a AS fr24
 FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-558@sha256:20f48bac1de5d3599fe67d9a035173ad23c8eb88d051f6e9f2551fbcae0699c2 AS planefinder
 FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-861@sha256:0314cd4d73d394ae9d54335b77a753fc088cb33dc01c3de529bdfb64c2288523 AS opensky
