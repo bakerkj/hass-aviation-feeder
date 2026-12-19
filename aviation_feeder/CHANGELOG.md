@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.0.21](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.20...aviation_feeder-v0.0.21) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** update adsb-ultrafeeder image to latest-build-1002 ([#335](https://github.com/bakerkj/hass-aviation-feeder/issues/335)) ([e1ec170](https://github.com/bakerkj/hass-aviation-feeder/commit/e1ec170d52f8abae54b803866404838f288a463a))
+* **deps:** update adsb-ultrafeeder image to latest-build-1004 ([#347](https://github.com/bakerkj/hass-aviation-feeder/issues/347)) ([e0a1526](https://github.com/bakerkj/hass-aviation-feeder/commit/e0a152669b1561bade0f8372f3608f0aa84f4dd3))
+* **deps:** update ghcr.io/astral-sh/uv docker tag to v0.13.13 ([#338](https://github.com/bakerkj/hass-aviation-feeder/issues/338)) ([ecc322e](https://github.com/bakerkj/hass-aviation-feeder/commit/ecc322e1ce30ad8d98e4a199fd5c47deb77ec958))
+* **deps:** update ghcr.io/plane-watch/docker-plane-watch:v0.0.11 docker digest to 514dfc6 ([#332](https://github.com/bakerkj/hass-aviation-feeder/issues/332)) ([e1e37b7](https://github.com/bakerkj/hass-aviation-feeder/commit/e1e37b7e392b785b921032a11920f61d27f56a2f))
+* **deps:** update piaware image to latest-build-683 ([#346](https://github.com/bakerkj/hass-aviation-feeder/issues/346)) ([67ea64b](https://github.com/bakerkj/hass-aviation-feeder/commit/67ea64b0d5a801df9acf1e802a95ea1101d0d583))
+* **deps:** update sdr-enthusiasts base images ([#353](https://github.com/bakerkj/hass-aviation-feeder/issues/353)) ([d90a4ab](https://github.com/bakerkj/hass-aviation-feeder/commit/d90a4aba6747e8a949da5f881559911622680c3e))
+* **deps:** update sdr-enthusiasts base images ([#356](https://github.com/bakerkj/hass-aviation-feeder/issues/356)) ([2daf8d4](https://github.com/bakerkj/hass-aviation-feeder/commit/2daf8d4ed7ad61f97ff2fec54f2ad0cccfd9817c))
+* **deps:** update uv to v0.13.14 ([#342](https://github.com/bakerkj/hass-aviation-feeder/issues/342)) ([9970312](https://github.com/bakerkj/hass-aviation-feeder/commit/99703127e2c1e1d07c6e6c723995678933dcee62))
+* **deps:** update uv to v0.13.15 ([#345](https://github.com/bakerkj/hass-aviation-feeder/issues/345)) ([a51b5fd](https://github.com/bakerkj/hass-aviation-feeder/commit/a51b5fd7f60a79833c5ada5b8a29e6d302fa8cc9))
+* **deps:** update uv to v0.14.0 ([#351](https://github.com/bakerkj/hass-aviation-feeder/issues/351)) ([676eecf](https://github.com/bakerkj/hass-aviation-feeder/commit/676eecf660f61836208bf447ca0cf47f7c535b29))
+
 ## [0.0.20](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.19...aviation_feeder-v0.0.20) (2026-12-04)
 
 
