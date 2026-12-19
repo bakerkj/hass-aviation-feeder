@@ -19,21 +19,21 @@
 # FROM so it is usable as a global build arg in the final-stage FROM. Builds
 # (local and CI) use this pinned default -- we intentionally do NOT ship a
 # build.yaml / let the HA builder override BUILD_FROM, so the digest stays fixed.
-ARG BUILD_FROM=ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1004@sha256:c16ede61ac8cc61e6f478d7e8bd22b3b5bc94f255cc776ae4e250589076cb28d
+ARG BUILD_FROM=ghcr.io/sdr-enthusiasts/docker-adsb-ultrafeeder:latest-build-1005@sha256:9a519e34cb0d77418a37acf9dbc742d0ad8d314ff843e90c1ace3440d7a15b93
 
 # --- Feeder source stages -------------------------------------------------
 # Images pinned to tag@digest so Renovate's dockerfile manager (grouped as
 # "sdr-enthusiasts base images") tracks and bumps them.
 FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
-FROM ghcr.io/sdr-enthusiasts/docker-dump978:latest-build-817@sha256:2ba6c7cd47c528832942765079f82b6f4c3b3b24356dacaeb8e31fc9ec892299 AS dump978
-FROM ghcr.io/sdr-enthusiasts/docker-piaware:latest-build-683@sha256:2b5f9228a2b9a6a947319950023bb3cacc2e25144a28491ae1609e9dc8711bad AS piaware
-FROM ghcr.io/sdr-enthusiasts/docker-flightradar24:latest-build-875@sha256:3a3a69d9c638cbf92b1c6bb48c3a520eb1107bdd1a454ae07196695a3d63885a AS fr24
-FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-558@sha256:20f48bac1de5d3599fe67d9a035173ad23c8eb88d051f6e9f2551fbcae0699c2 AS planefinder
-FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-861@sha256:0314cd4d73d394ae9d54335b77a753fc088cb33dc01c3de529bdfb64c2288523 AS opensky
-FROM ghcr.io/sdr-enthusiasts/docker-adsbhub:latest-build-546@sha256:2a12260c9288755bbdcdd7398466dc95b7cd22400fdaa580fd534aaa7b0c08fb AS adsbhub
+FROM ghcr.io/sdr-enthusiasts/docker-dump978:latest-build-820@sha256:62ca550a1605dea75d929749aaf33d2fe63d1eedbff1012a6932a4e0050e92b1 AS dump978
+FROM ghcr.io/sdr-enthusiasts/docker-piaware:latest-build-684@sha256:3d14a1b29c262738f2483969cefcdb7316949a49be5f2baa11ac96af1ce75c83 AS piaware
+FROM ghcr.io/sdr-enthusiasts/docker-flightradar24:latest-build-877@sha256:ea7740a73b80f8c0732e273b845d9263dad1edb796beb919b8b7c6ee486255c6 AS fr24
+FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-560@sha256:dcc296c7c588c3c2bd1ab214f0bd4ad35a0a514f0c4531cdbf279a9ae94cf212 AS planefinder
+FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-863@sha256:560f3b5eebd86cea56c0a411951b92a8ad4ed6cc89cf4b6e53b3df58f557358d AS opensky
+FROM ghcr.io/sdr-enthusiasts/docker-adsbhub:latest-build-548@sha256:f00c3e9c58ba16ef1667ea3e7699c0443b2619699c9d1eab8b1d8c643d044b28 AS adsbhub
 FROM ghcr.io/plane-watch/docker-plane-watch:v0.0.11@sha256:514dfc6ccf216b5b042b3573a818edec1191fbf148bbc3c722489d27b2ef0da6 AS planewatch
-FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-121@sha256:6a2a06d84d217bf316f5f08c865058ff275a5b15b24371cdc57cb3fccc90e31f AS sdrmap
-FROM ghcr.io/sdr-enthusiasts/docker-radarbox:latest-build-906@sha256:d7e5ea554e777f7486cd50c77678340cc98a99e218994ec38a4731f7794837a2 AS radarbox
+FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-122@sha256:469d256001c88a66ba28513365fb76a284a5b64ed1635530b8e84aeb1a39e26b AS sdrmap
+FROM ghcr.io/sdr-enthusiasts/docker-radarbox:latest-build-907@sha256:f3916805b7c1e4b0bfae9a20c11087af69fdf978b47f8376d32e299017be8aa9 AS radarbox
 # AirNav ships rbfeeder only for ARM. On arm64 the base image has a NATIVE
 # rbfeeder (and no qemu); on amd64 it has the armhf binary + qemu-arm-static.
 # Stage exactly the runtime this arch needs into /rbx so the final image can copy
@@ -59,7 +59,7 @@ RUN set -eu; mkdir -p /rbx/usr/bin; \
     fi
 
 # 1090MHz UK feeder source: just the self-contained `radar` binary (glibc-only).
-FROM ghcr.io/sdr-enthusiasts/docker-radar1090:latest-build-337@sha256:52635122c53c8839b9d6653fa1bf25da933fc62de5df9bb043207cc3e1280730 AS radar1090
+FROM ghcr.io/sdr-enthusiasts/docker-radar1090:latest-build-339@sha256:837e155e2e85c10de4891372fd9f5473dc5c8de0430c3c32dbcd87ca876e1250 AS radar1090
 
 # --- Final image ----------------------------------------------------------
 FROM ${BUILD_FROM}
