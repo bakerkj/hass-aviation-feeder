@@ -29,7 +29,7 @@ FROM ghcr.io/sdr-enthusiasts/docker-dump978:latest-build-821@sha256:97c8b1a6adf4
 FROM ghcr.io/sdr-enthusiasts/docker-piaware:latest-build-685@sha256:4023d74efe9158f0a9cdaf443a2ecc363345084c669be20e9facf8f5ede9636a AS piaware
 FROM ghcr.io/sdr-enthusiasts/docker-flightradar24:latest-build-878@sha256:876b92ef72061449d4935657f824a8964f15d0a78740233eefd010495ff24656 AS fr24
 FROM ghcr.io/sdr-enthusiasts/docker-planefinder:latest-build-561@sha256:468b79540596b63547b42f735a136f3c7d8344196a7f6ae119981be103eeee67 AS planefinder
-FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-864@sha256:836e71e646116730f00d7c48c172cb8e2939cccf47b07540534ae09ff746aba1 AS opensky
+FROM ghcr.io/sdr-enthusiasts/docker-opensky-network:latest-build-865@sha256:ad451ba24bc63ab6a1da2320eb6db040227e7c2d87fb8ada307b4326411d0a86 AS opensky
 FROM ghcr.io/sdr-enthusiasts/docker-adsbhub:latest-build-549@sha256:de239bb3dfc695b3c8dc71c70d656ea4944bd980dadb49f7791353517c5f32c3 AS adsbhub
 FROM ghcr.io/plane-watch/docker-plane-watch:v0.0.11@sha256:514dfc6ccf216b5b042b3573a818edec1191fbf148bbc3c722489d27b2ef0da6 AS planewatch
 FROM ghcr.io/sdr-enthusiasts/docker-sdrmap:latest-build-123@sha256:31e0812e4ffa2a91e866f56d39483b11f8aac989ab59c94e753ee4c33696f226 AS sdrmap
