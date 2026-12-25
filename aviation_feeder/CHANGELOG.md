@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.22](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.21...aviation_feeder-v0.0.22) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** update adsb-ultrafeeder image to latest-build-1007 ([#360](https://github.com/bakerkj/hass-aviation-feeder/issues/360)) ([c39c7d0](https://github.com/bakerkj/hass-aviation-feeder/commit/c39c7d0544ee744e58df0ea9acdbfa6c28968773))
+* **deps:** update opensky-network image to latest-build-865 ([#358](https://github.com/bakerkj/hass-aviation-feeder/issues/358)) ([20477dd](https://github.com/bakerkj/hass-aviation-feeder/commit/20477dd494d49ed5faf1c0c6cd75d05b1fd643fd))
+
 ## [0.0.21](https://github.com/bakerkj/hass-aviation-feeder/compare/aviation_feeder-v0.0.20...aviation_feeder-v0.0.21) (2026-12-19)
 
 
