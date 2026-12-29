@@ -451,6 +451,7 @@ add_aggregator feed_adsbexchange feed1.adsbexchange.com 30004 feed.adsbexchange.
 # instructions.
 add_aggregator feed_adsbone feed.adsb.one 64004 feed.adsb.one 64006 adsbone_uuid
 add_aggregator feed_hpradar skyfeed.hpradar.com 30004 skyfeed.hpradar.com 31090 hpradar_uuid
+add_aggregator feed_koluje feed.koluje.pl 30004 "" "" koluje_uuid
 
 # Raw passthrough for anything not covered above (advanced users).
 RAW_UF="$(opt ultrafeeder_config)"

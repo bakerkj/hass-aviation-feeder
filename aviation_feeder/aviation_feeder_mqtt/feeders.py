@@ -74,6 +74,7 @@ COMMUNITY_FEEDERS: list[tuple[str, str, str, str, int]] = [
         30004,
     ),
     ("avdelphi", "AVDelphi", "feed_avdelphi", "data.avdelphi.com", 24999),
+    ("koluje", "Koluje", "feed_koluje", "feed.koluje.pl", 30004),
     ("flyitaly", "Fly Italy ADSB", "feed_flyitaly", "dati.flyitalyadsb.com", 4905),
     ("adsbitalia", "ADSBItalia", "feed_adsbitalia", "feed.adsbitalia.it", 31108),
     (

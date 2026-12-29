@@ -56,7 +56,7 @@ MLAT_STATS_BASENAMES: dict[str, str] = {
     "radarbox": "radarbox",  # written by the rbfeeder-mlat shim's --stats-json
 }
 
-# feeder keys that have MLAT at all (avdelphi and adsbhub have none).
+# feeder keys that have MLAT at all (avdelphi, koluje and adsbhub have none).
 MLAT_CAPABLE = frozenset(MLAT_STATS_BASENAMES)
 
 # Feeders whose mlat-server never sends the `stats` message, so peer_count and
