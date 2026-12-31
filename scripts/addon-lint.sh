@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-docker build -q -t ha-addon-linter \
-  https://github.com/frenck/action-addon-linter.git#main:src >/dev/null
+image="ghcr.io/frenck/action-app-linter:3.0.0"
 
 rc=0
 for f in "$@"; do
@@ -11,6 +10,6 @@ for f in "$@"; do
     -e INPUT_PATH=/data \
     -e INPUT_COMMUNITY=false \
     -v "$(pwd)/${d}:/data" \
-    ha-addon-linter || rc=1
+    "${image}" || rc=1
 done
 exit "${rc}"

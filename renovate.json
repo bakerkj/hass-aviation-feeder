@@ -61,6 +61,15 @@
     },
     {
       "customType": "regex",
+      "description": "frenck/action-app-linter image run by the local addon-lint hook",
+      "managerFilePatterns": ["/^scripts/addon-lint\\.sh$/"],
+      "matchStrings": [
+        "(?<depName>ghcr\\.io/frenck/action-app-linter):(?<currentValue>[\\d.]+)"
+      ],
+      "datasourceTemplate": "docker"
+    },
+    {
+      "customType": "regex",
       "description": "uv tool required-version pin in pyproject.toml [tool.uv]",
       "managerFilePatterns": ["/(^|/)pyproject\\.toml$/"],
       "matchStrings": ["required-version\\s*=\\s*\"(?<currentValue>[^\"]+)\""],
