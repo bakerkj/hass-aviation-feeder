@@ -104,7 +104,7 @@ repos:
         args: ["-w", "-i", "2", "-ci"]
 
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.17.0
+    rev: v2.19.0
     hooks:
       - id: hadolint
         args:
@@ -151,7 +151,7 @@ repos:
           - --regex-variant
           - python
           - --schemafile
-          - https://raw.githubusercontent.com/frenck/action-addon-linter/v2.21.3/src/config.schema.json
+          - https://raw.githubusercontent.com/frenck/action-addon-linter/v3.0.0/src/applinter/schemas/config.schema.json
       - id: check-jsonschema
         name: Validate Home Assistant add-on build schema
         files: ^[^/]+/build\.ya?ml$
@@ -159,7 +159,7 @@ repos:
           - --regex-variant
           - python
           - --schemafile
-          - https://raw.githubusercontent.com/frenck/action-addon-linter/v2.21.3/src/build.schema.json
+          - https://raw.githubusercontent.com/frenck/action-addon-linter/v3.0.0/src/applinter/schemas/build.schema.json
 
   - repo: local
     hooks:
