@@ -354,6 +354,7 @@ row is verified against the `add_aggregator` calls.
 | `feed_planespotters` | [Planespotters](https://www.planespotters.net/) | `feed.planespotters.net:30004` | `mlat.planespotters.net:31090` |
 | `feed_theairtraffic` | [TheAirTraffic](https://theairtraffic.com/)     | `feed.theairtraffic.com:30004` | `feed.theairtraffic.com:31090` |
 | `feed_avdelphi`      | [AVDelphi](https://www.avdelphi.com/)           | `data.avdelphi.com:24999`      | _(no MLAT)_                    |
+| `feed_koluje`        | [Koluje](https://koluje.pl/)                    | `feed.koluje.pl:30004`         | _(no MLAT)_                    |
 | `feed_flyitaly`      | [Fly Italy ADSB](https://flyitalyadsb.com/)     | `dati.flyitalyadsb.com:4905`   | `dati.flyitalyadsb.com:30100`  |
 | `feed_adsbitalia`    | [ADSBItalia](https://www.adsbitalia.it/)        | `feed.adsbitalia.it:31108`     | `mlat.adsbitalia.it:41113`     |
 | `feed_adsbexchange`  | [ADS-B Exchange](https://www.adsbexchange.com/) | `feed1.adsbexchange.com:30004` | `feed.adsbexchange.com:31090`  |
@@ -737,9 +738,9 @@ and then sends SIGKILL.
   explicit basenames set in their run scripts), and **radarbox** (written by the
   `rbfeeder-mlat` shim's own `--stats-json`). Exposes `mlat_peers`
   (`peer_count`) and `mlat_sync` (`good_sync_percentage_last_hour`).
-  `MLAT_CAPABLE` is the set of keys with any MLAT (avdelphi and adsbhub have
-  none). piaware is **not** here — it uses `fa-mlat-client`, so its MLAT health
-  comes from its own `status.json` (`app_reports.py`).
+  `MLAT_CAPABLE` is the set of keys with any MLAT (avdelphi, koluje and adsbhub
+  have none). piaware is **not** here — it uses `fa-mlat-client`, so its MLAT
+  health comes from its own `status.json` (`app_reports.py`).
 - **`app_reports.py`** — per-feeder application self-reports, for the feeders
   the kernel socket path can't see or that carry semantic health: **piaware**
   `/run/piaware/status.json` (FlightAware/MLAT/radio `green|yellow|red` +

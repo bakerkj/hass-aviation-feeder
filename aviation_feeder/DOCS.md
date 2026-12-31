@@ -168,6 +168,7 @@ with no separate toggle; OpenSky, ADSBHub, and 1090MHz UK are ADS-B only.
 | [Planespotters](https://www.planespotters.net/)                | `feed_planespotters` | `uuid` (or `planespotters_uuid`)                                         | `planespotters_mlat` |
 | [TheAirTraffic](https://theairtraffic.com/)                    | `feed_theairtraffic` | `uuid` (or `theairtraffic_uuid`)                                         | `theairtraffic_mlat` |
 | [AVDelphi](https://www.avdelphi.com/)                          | `feed_avdelphi`      | `uuid` (or `avdelphi_uuid`)                                              | — (no MLAT)          |
+| [Koluje](https://koluje.pl/)                                   | `feed_koluje`        | `uuid` (or `koluje_uuid`)                                                | — (no MLAT)          |
 | [Fly Italy ADSB](https://flyitalyadsb.com/)                    | `feed_flyitaly`      | `uuid` (or `flyitaly_uuid`)                                              | `flyitaly_mlat`      |
 | [ADSBItalia](https://www.adsbitalia.it/)                       | `feed_adsbitalia`    | `uuid` (or `adsbitalia_uuid`)                                            | `adsbitalia_mlat`    |
 | [ADS-B Exchange](https://www.adsbexchange.com/)                | `feed_adsbexchange`  | `uuid` (or `adsbexchange_uuid`)                                          | `adsbexchange_mlat`  |

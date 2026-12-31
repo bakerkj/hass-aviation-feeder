@@ -313,6 +313,16 @@ configuration:
     description:
       Only applies when Feed HpRadar is on. On by default (ADS-B + MLAT); off
       feeds ADS-B only.
+  feed_koluje:
+    name: Feed Koluje
+    description:
+      Feed the Koluje aggregator (ADS-B only; no MLAT). See
+      https://adsb.koluje.pl/
+  koluje_uuid:
+    name: Koluje UUID override
+    description:
+      Only used when Feed Koluje is on. Overrides the station UUID for Koluje
+      only; blank uses the shared Station UUID.
   enable_opensky:
     name: Feed OpenSky Network
     description:
